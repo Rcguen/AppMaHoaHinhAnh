@@ -1,0 +1,26 @@
+Môi trường ảo Python
+
+venv_app/
+.venv/
+venv/
+
+Files đóng gói PyInstaller
+
+build/
+dist/
+*.spec
+
+Cache của Python
+
+pycache/
+*.pyc
+.py[cod]
+
+File cache mô hình (ví dụ: .torch)
+
+.torch/
+
+Các file kết quả (đã bảo vệ)
+
+protected_.png
+protected_.jpg
